@@ -3,9 +3,6 @@
 # Hi, I'm Muthuraja Palanivel 👋
 
 ### Java Developer | Automation Tester | Flutter Developer | SEO Enthusiast
-# Hi, I'm Muthuraja Palanivel 👋
-
-### Java Developer | Automation Tester | Flutter Developer | SEO Enthusiast
 
 Welcome to my GitHub profile! I'm passionate about software development, test automation, mobile application development, and web optimization.
 
