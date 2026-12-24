@@ -1,5 +1,5 @@
 <div align="center">
-<img src="Muthuraja_Profile-Banner.png" width="100%">
+<img src="assets/profile-banner.png" width="100%">
 </div>
 # Hi, I'm Muthuraja Palanivel 👋
 
