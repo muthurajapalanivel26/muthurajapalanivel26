@@ -1,6 +1,8 @@
-<div align="center">
-<img src="assets/profile-banner.png" width="100%">
-</div>
+![Muthuraja Palanivel Profile Banner](Muthuraja_Profile_Banner.png)
+
+# Hi, I'm Muthuraja Palanivel 👋
+
+### Java Developer | Automation Tester | Flutter Developer | SEO Enthusiast
 # Hi, I'm Muthuraja Palanivel 👋
 
 ### Java Developer | Automation Tester | Flutter Developer | SEO Enthusiast
