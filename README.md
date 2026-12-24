@@ -1,3 +1,6 @@
+<div align="center">
+<img src="Muthuraja_Profile-Banner.png" width="100%">
+</div>
 # Hi, I'm Muthuraja Palanivel 👋
 
 ### Java Developer | Automation Tester | Flutter Developer | SEO Enthusiast
